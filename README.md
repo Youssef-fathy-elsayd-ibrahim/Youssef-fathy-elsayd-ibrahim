@@ -162,7 +162,6 @@ RPG-style productivity app backed by PostgreSQL.
 
 <img src="https://streak-stats.demolab.com?user=Youssef-fathy-elsayd-ibrahim&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=Youssef-fathy-elsayd-ibrahim&theme=tokyonight&no-frame=true&column=7&margin-w=8" alt="Trophies" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Youssef-fathy-elsayd-ibrahim&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph" />
 
@@ -213,6 +212,3 @@ Looking for a data analyst or data engineer, or want to build a dashboard togeth
 <div align="center">
 <sub>📍 Egypt · Open to data opportunities · <i>Clean data, clear answers.</i></sub>
 </div>
-#   Y o u s s e f - f a t h y - e l s a y d - i b r a h i b  
- #   Y o u s s e f - f a t h y - e l s a y d - i b r a h i m  
- 
