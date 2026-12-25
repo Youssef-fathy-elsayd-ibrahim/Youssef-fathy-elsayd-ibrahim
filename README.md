@@ -149,7 +149,7 @@ RPG-style productivity app backed by PostgreSQL.
 
 - 🪖 **Computer Operator, military service, Ministry of Interior** (Jul 2025 – Sep 2026): Excel/Word records, Python for personnel workflows, helped train new team members.
 - 🎓 **BSc Computer Science, Nahda University** (2020 – 2024), GPA 3.32/4.00.
-- 🧠 **ICPC** competitor (2022, 2023). ♟️ Chess and 🏓 ping-pong player.
+- 🧠 **ICPC** competitor (2022, 2023). 
 
 ---
 
