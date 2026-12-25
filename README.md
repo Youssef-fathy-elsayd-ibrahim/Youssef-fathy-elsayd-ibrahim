@@ -162,9 +162,6 @@ RPG-style productivity app backed by PostgreSQL.
 
 <img src="https://streak-stats.demolab.com?user=Youssef-fathy-elsayd-ibrahim&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Youssef-fathy-elsayd-ibrahim&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Youssef-fathy-elsayd-ibrahim/Youssef-fathy-elsayd-ibrahim/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Youssef-fathy-elsayd-ibrahim/Youssef-fathy-elsayd-ibrahim/output/github-snake.svg" />
